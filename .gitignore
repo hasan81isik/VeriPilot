@@ -1,0 +1,24 @@
+﻿# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Local files
+*.local
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
