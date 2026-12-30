@@ -47,7 +47,7 @@ import {
   getReorderSuggestion,
 } from "./inventory/inventoryUtils";
 import "./VeriPilotHome.css";
-
+import veriPilotLogo from "./assets/veripilot-logo.png";
 const AIModule = lazy(() => import("./AIModule"));
 const CustomerModule = lazy(() => import("./CustomerModule"));
 const ImportModule = lazy(() => import("./ImportModule"));
@@ -676,29 +676,19 @@ function Sidebar({
 
       <aside className={`vp-sidebar ${mobileOpen ? "is-open" : ""}`}>
         <div className="vp-brand">
-          <div className="vp-brand-icon">
-            <Activity size={23} />
-          </div>
-          <div>
-            <div className="vp-brand-name">VeriPilot</div>
-            <div className="vp-brand-caption">BUSINESS INTELLIGENCE</div>
-          </div>
-          <button
-            type="button"
-            className="vp-mobile-close"
-            onClick={onClose}
-            aria-label="Menüyü kapat"
-          >
-            <X size={19} />
-          </button>
+          <img
+            src={veriPilotLogo}
+            alt="VeriPilot"
+            className="vp-brand-logo"
+            style={{
+              display: "block",
+              width: "190px",
+              height: "48px",
+              objectFit: "contain",
+              background: "#eeeeee"
+            }}
+          />
         </div>
-
-        <div className="vp-sidebar-section">
-          <span className="vp-section-label">
-            {isEnglish ? "WORKSPACE" : "ÇALIŞMA ALANI"}
-          </span>
-        </div>
-
         <div className="vp-business-dropdown" ref={businessRef}>
           <button
             type="button"

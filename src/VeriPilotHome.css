@@ -5926,3 +5926,52 @@ button {
   background: #11131b;
   color-scheme: dark;
 }
+
+/* VeriPilot marka logosu */
+.vp-brand-logo {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: 48px;
+  object-fit: contain;
+  object-position: left center;
+  flex-shrink: 0;
+}
+
+/* VeriPilot logosunun arka planını temizle */
+.vp-brand {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Logo görseli */
+.vp-brand-logo {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: 48px;
+  object-fit: contain;
+  object-position: left center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.vp-brand-logo {
+  display: block;
+  width: 230px;
+  max-width: 100%;
+  height: 64px;
+  object-fit: contain;
+  object-position: left center;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  flex-shrink: 0;
+}
